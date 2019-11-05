@@ -1,1 +1,1 @@
-## aead加密方式
+### [aead高级加密方式](https://github.com/zk-123/shadowsocks/wiki/Aead%E9%AB%98%E7%BA%A7%E5%8A%A0%E5%AF%86%E6%96%B9%E5%BC%8F)
