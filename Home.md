@@ -1,1 +1,2 @@
+### [官方协议](https://github.com/zk-123/shadowsocks/wiki/%E5%AE%98%E6%96%B9%E5%8D%8F%E8%AE%AE)
 ### [aead高级加密方式](https://github.com/zk-123/shadowsocks/wiki/Aead%E9%AB%98%E7%BA%A7%E5%8A%A0%E5%AF%86%E6%96%B9%E5%BC%8F)
