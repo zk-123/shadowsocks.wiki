@@ -65,4 +65,11 @@ AE_decrypt(key, nonce, ciphertext, tag) => message
 + `nonce`是一个从0开始，每次加密或解密就会递增的，无符号的小端整数（小端整数就是只有第一个字节递增）。
 + 每个加密块都会加密/解密两次，`nonce`也要递增两次。
 
+### UDP协议
+`aead`加密方式的每个UDP包应该有以下结构：
+```
+[salt][encrypted payload][tag]
+```
+开始的`salt`用于生成子密钥，每个`UDP`的`salt`应随机生成以确保其唯一性，每个`UDP`数据包都使用全0字节作为`nonce`以加密/解密。
+
 > Translated from http://shadowsocks.org/en/spec/AEAD-Ciphers.html
